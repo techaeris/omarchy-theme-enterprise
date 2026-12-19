@@ -1,0 +1,15 @@
+/* ENTERPRISE: LCARS Edition — Waybar Palette */
+@define-color background #06070a;
+@define-color surface #0c0e14;
+@define-color foreground #d8dce6;
+@define-color bright_foreground #f2f4fa;
+@define-color accent #ff9933;
+@define-color accent_secondary #9999ff;
+@define-color peach_tan #ff9966;
+@define-color lavender #cc99cc;
+@define-color ice_cyan #88ccff;
+@define-color systems_green #99cc66;
+@define-color selection #332b40;
+@define-color muted #7a8296;
+@define-color critical #ff9966;
+@define-color border #1a1d28;

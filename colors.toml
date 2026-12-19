@@ -1,0 +1,73 @@
+# ENTERPRISE: LCARS Edition (`enterprise`) — Omarchy 4.6+ Theme Palette
+# Built natively on Omarchy 4.6's colors.toml template engine
+# Surfaces: Deep Space Black (#06070a), Console Panel (#0c0e14), Starship Slate (#1a1d28), LCARS Plum (#332b40)
+# Typography: Bridge White (#d8dce6), Starlight White (#f2f4fa), Sensor Gray (#7a8296)
+# Accents: Amber-Gold (#ff9933 / #ffbb66), Peach-Tan (#ff9966 / #ffaa88), Periwinkle (#9999ff / #b3b3ff),
+#          Lavender (#cc99cc / #dfb3df), Ice Cyan (#88ccff / #aaddff), Systems Green (#99cc66 / #b3e085)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#ff9933"
+accent_secondary = "#9999ff"
+cursor = "#ff9933"
+selection = "#332b40"
+selection_background = "#332b40"
+selection_foreground = "#f2f4fa"
+muted = "#7a8296"
+
+# Boot Splash & Login Accents
+splash_accent = "#ff9933"
+splash_foreground = "#f2f4fa"
+
+# Backgrounds (Deep Space Black, Console Panel & Starship Slate)
+background = "#06070a"
+dark_surface = "#0c0e14"
+dark_background = "#0c0e14"
+darker_background = "#040507"
+lighter_background = "#1a1d28"
+
+# Foregrounds (Bridge White, Starlight White & Sensor Gray)
+foreground = "#d8dce6"
+dark_foreground = "#7a8296"
+light_foreground = "#e6eaf2"
+bright_foreground = "#f2f4fa"
+
+# Hyprland & Shell Active/Inactive Border Gradients (LCARS Amber-Gold -> Peach-Tan -> Lavender)
+hyprland_active_border = "rgba(ff9933ee) rgba(ff9966ee) rgba(cc99ccee) 45deg"
+hyprland_inactive_border = "rgba(1a1d28cc)"
+
+# Semantic Colors (TNG LCARS Spectrum — WCAG contrast verified on #06070a)
+red = "#ff9966"
+green = "#99cc66"
+yellow = "#ff9933"
+orange = "#ff9966"
+blue = "#9999ff"
+magenta = "#cc99cc"
+cyan = "#88ccff"
+brown = "#c4845a"
+
+bright_red = "#ffaa88"
+bright_green = "#b3e085"
+bright_yellow = "#ffbb66"
+bright_blue = "#b3b3ff"
+bright_magenta = "#dfb3df"
+bright_cyan = "#aaddff"
+
+# Standard 16-Color ANSI Palette (ENTERPRISE: LCARS Specification)
+color0 = "#06070a"
+color1 = "#ff9966"
+color2 = "#99cc66"
+color3 = "#ff9933"
+color4 = "#9999ff"
+color5 = "#cc99cc"
+color6 = "#88ccff"
+color7 = "#d8dce6"
+color8 = "#1a1d28"
+color9 = "#ffaa88"
+color10 = "#b3e085"
+color11 = "#ffbb66"
+color12 = "#b3b3ff"
+color13 = "#dfb3df"
+color14 = "#aaddff"
+color15 = "#f2f4fa"

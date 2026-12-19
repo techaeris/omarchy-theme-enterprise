@@ -1,0 +1,54 @@
+/* ENTERPRISE: LCARS Edition — GTK 3 & GTK 4 Starfleet LCARS Palette */
+@define-color background #06070a;
+@define-color surface #0c0e14;
+@define-color selection_plum #332b40;
+@define-color raised_surface #1a1d28;
+@define-color foreground #d8dce6;
+@define-color bright_foreground #f2f4fa;
+@define-color sensor_gray #7a8296;
+@define-color amber_gold #ff9933;
+@define-color bright_amber #ffbb66;
+@define-color peach_tan #ff9966;
+@define-color bright_peach #ffaa88;
+@define-color periwinkle #9999ff;
+@define-color bright_periwinkle #b3b3ff;
+@define-color lavender #cc99cc;
+@define-color ice_cyan #88ccff;
+@define-color systems_green #99cc66;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@raised_surface, 0.90);
+@define-color card_bg_color @surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @amber_gold;
+@define-color accent_fg_color @background;
+@define-color accent_color @bright_amber;
+@define-color destructive_bg_color @peach_tan;
+@define-color destructive_fg_color @background;
+@define-color success_bg_color @systems_green;
+@define-color success_fg_color @background;
+@define-color warning_bg_color @amber_gold;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @bright_peach;
+@define-color error_fg_color @background;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_plum;
+@define-color theme_selected_fg_color @bright_foreground;
+@define-color insensitive_fg_color @sensor_gray;
+@define-color borders alpha(@raised_surface, 0.90);

@@ -1,0 +1,21 @@
+# ENTERPRISE: LCARS Edition — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "ENTERPRISE: LCARS Edition" in Strata's Your Themes library.
+
+[[themes]]
+id = "enterprise"
+name = "ENTERPRISE: LCARS Edition"
+background = "#06070a"
+surface = "#0c0e14"
+text = "#d8dce6"
+accent = "#ff9933"
+danger = "#ff9966"
+muted = "#1a1d28"
+highlight = "#332b40"
+border = "#1a1d28"
+dim_text = "#7a8296"
+syntax_keyword = "#cc99cc"
+syntax_string = "#99cc66"
+syntax_constant = "#ffbb66"
+syntax_type = "#88ccff"
+syntax_preprocessor = "#9999ff"

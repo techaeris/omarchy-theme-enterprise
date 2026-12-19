@@ -1,0 +1,113 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/enterprise.txt",
+    "color": {
+      "1": "38;2;242;244;250",
+      "2": "38;2;255;153;51",
+      "3": "38;2;255;153;102",
+      "4": "38;2;153;153;255",
+      "5": "38;2;136;204;255",
+      "6": "38;2;122;130;150"
+    },
+    "padding": {
+      "top": 1,
+      "right": 3,
+      "left": 1
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "disableLinewrap": true
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[1;38;2;255;153;51mENTERPRISE\u001b[0m \u001b[38;2;153;153;255m//\u001b[0m \u001b[1;38;2;242;244;250mLCARS EDITION\u001b[0m \u001b[38;2;204;153;204m•\u001b[0m \u001b[38;2;136;204;255mNCC-1701-D\u001b[0m \u001b[38;2;122;130;150m◈ STARFLEET OPS\u001b[0m"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;255;153;51m━━━━━━━━━━━━━━━━━━━\u001b[38;2;255;153;102m━━━━━━━━━━━━━━\u001b[38;2;153;153;255m━━━━━━━━━━━━━━\u001b[38;2;204;153;204m━━━━━━━━━━━━\u001b[0m"
+    },
+    {
+      "type": "title",
+      "key": "󰀄 Bridge  ",
+      "keyColor": "38;2;255;153;51",
+      "format": "{user-name}@{host-name}"
+    },
+    {
+      "type": "os",
+      "key": "󰣇 OS      ",
+      "keyColor": "38;2;255;153;102"
+    },
+    {
+      "type": "kernel",
+      "key": " Kernel  ",
+      "keyColor": "38;2;136;204;255"
+    },
+    {
+      "type": "uptime",
+      "key": "󱫐 Mission ",
+      "keyColor": "38;2;153;204;102"
+    },
+    {
+      "type": "packages",
+      "key": "󰏖 Modules ",
+      "keyColor": "38;2;255;187;102"
+    },
+    {
+      "type": "wm",
+      "key": " Helm WM ",
+      "keyColor": "38;2;153;153;255"
+    },
+    {
+      "type": "terminal",
+      "key": " Console ",
+      "keyColor": "38;2;204;153;204"
+    },
+    {
+      "type": "terminalfont",
+      "key": " Font    ",
+      "keyColor": "38;2;179;179;255"
+    },
+    {
+      "type": "cpu",
+      "key": " Core CPU",
+      "keyColor": "38;2;255;153;51",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": " Deflectr",
+      "keyColor": "38;2;136;204;255",
+      "format": "{name}"
+    },
+    {
+      "type": "display",
+      "key": "󱄄 Viewscrn",
+      "keyColor": "38;2;255;153;102"
+    },
+    {
+      "type": "memory",
+      "key": " Isolinear",
+      "keyColor": "38;2;204;153;204"
+    },
+    {
+      "type": "disk",
+      "key": "󰋊 Storage ",
+      "keyColor": "38;2;153;204;102",
+      "folders": "/"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;26;29;40m───────────────────────────────────────────────────────────\u001b[0m"
+    },
+    {
+      "type": "colors",
+      "symbol": "square"
+    },
+    "break"
+  ]
+}

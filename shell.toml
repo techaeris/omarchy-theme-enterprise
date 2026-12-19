@@ -1,0 +1,127 @@
+# ENTERPRISE: LCARS Edition — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Deep Space Black (#06070a) & Console Panel (#0c0e14) surfaces, Bridge White (#d8dce6) & Starlight White (#f2f4fa)
+# typography, LCARS Plum (#332b40) selection, Starship Slate (#1a1d28) raised surfaces, and Amber-Gold / Peach-Tan /
+# Periwinkle / Lavender / Ice Cyan accents.
+
+[bar]
+background       = "#06070a"
+background-alpha = 0.94
+text             = "#d8dce6"
+active           = "#ff9933"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(ff9933ee) rgba(ff9966ee) rgba(cc99ccee) 45deg"
+active-border-foreground = "rgba(ff9933ee) rgba(9999ffee) 45deg"
+
+[controls]
+normal-color        = "#d8dce6"
+normal-fill-alpha   = 0.05
+normal-border       = "#1a1d28"
+normal-border-width = 1
+normal-border-alpha = 0.65
+
+hover-cursor-color        = "#f2f4fa"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#ff9933"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.72
+
+focus-color        = "#ff9933"
+focus-fill-alpha   = 0.14
+focus-border       = "#9999ff"
+focus-border-width = 1
+focus-border-alpha = 0.80
+
+selected-color        = "#332b40"
+selected-fill-alpha   = 0.78
+selected-border       = "#ff9933"
+selected-border-width = 1
+selected-border-alpha = 0.90
+
+pressed-fill-alpha   = 0.30
+selection-fill-alpha = 0.52
+
+[popups]
+background       = "#0c0e14"
+background-alpha = 0.96
+text             = "#d8dce6"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#0c0e14"
+background-alpha = 0.97
+text             = "#f2f4fa"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#0c0e14"
+background-alpha = 0.96
+text             = "#d8dce6"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#88ccff"
+
+[launcher]
+background                = "#06070a"
+background-alpha          = 0.96
+text                      = "#d8dce6"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#040507"
+scrim-alpha               = 0.70
+selected-background       = "#332b40"
+selected-background-alpha = 0.84
+selected-text             = "#f2f4fa"
+selected-border           = "#ff9933"
+selected-border-alpha     = 0.90
+
+[menu]
+background                = "#06070a"
+background-alpha          = 0.96
+text                      = "#d8dce6"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#040507"
+scrim-alpha               = 0.70
+selected-background       = "#332b40"
+selected-background-alpha = 0.84
+selected-text             = "#f2f4fa"
+selected-border           = "#cc99cc"
+selected-border-alpha     = 0.88
+
+[polkit]
+background       = "#0c0e14"
+background-alpha = 0.98
+text             = "#d8dce6"
+text-error       = "#ff9966"
+border           = "hyprland.active-border"
+border-error     = "#ff9966"
+border-alpha     = 1.0
+scrim            = "#040507"
+scrim-alpha      = 0.74
+accent           = "#ff9933"
+
+[lock]
+background       = "#06070a"
+background-alpha = 0.88
+text             = "#f2f4fa"
+placeholder      = "#7a8296"
+text-error       = "#ff9966"
+border           = "rgba(ff9933ee) rgba(9999ffee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#ff9966"
+border-alpha     = 1.0
+selection        = "#ff9933"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#d8dce6"
+selected-border         = "#ff9933"
+selected-border-alpha   = 1.0
+unselected-border       = "#1a1d28"
+unselected-border-alpha = 0.60

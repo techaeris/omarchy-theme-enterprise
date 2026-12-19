@@ -1,0 +1,98 @@
+# ENTERPRISE: LCARS Edition — btop Theme
+# Deep Space Black (#06070a), Console Panel (#0c0e14), Starship Slate (#1a1d28),
+# LCARS Amber-Gold (#ff9933), Peach-Tan (#ff9966), Periwinkle (#9999ff),
+# Lavender (#cc99cc), Ice Cyan (#88ccff), and Systems Green (#99cc66).
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#06070a"
+
+# Main text color
+theme[main_fg]="#d8dce6"
+
+# Title color for boxes
+theme[title]="#f2f4fa"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#ff9933"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#332b40"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f2f4fa"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#7a8296"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#d8dce6"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1a1d28"
+
+# Misc colors for processes box
+theme[proc_misc]="#cc99cc"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#ff9933"
+theme[mem_box]="#9999ff"
+theme[net_box]="#88ccff"
+theme[proc_box]="#cc99cc"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1a1d28"
+
+# Temperature graph color (Ice Cyan -> Amber-Gold -> Peach-Tan)
+theme[temp_start]="#88ccff"
+theme[temp_mid]="#ff9933"
+theme[temp_end]="#ff9966"
+
+# CPU graph colors (Amber-Gold -> Peach-Tan -> Lavender)
+theme[cpu_start]="#ff9933"
+theme[cpu_mid]="#ff9966"
+theme[cpu_end]="#cc99cc"
+
+# Mem/Disk free meter
+theme[free_start]="#88ccff"
+theme[free_mid]="#99cc66"
+theme[free_end]="#b3e085"
+
+# Mem/Disk cached meter
+theme[cached_start]="#88ccff"
+theme[cached_mid]="#9999ff"
+theme[cached_end]="#b3b3ff"
+
+# Mem/Disk available meter
+theme[available_start]="#aaddff"
+theme[available_mid]="#99cc66"
+theme[available_end]="#ffbb66"
+
+# Mem/Disk used meter (Amber-Gold -> Lavender -> Peach-Tan)
+theme[used_start]="#ff9933"
+theme[used_mid]="#cc99cc"
+theme[used_end]="#ffaa88"
+
+# Download graph colors (Ice Cyan -> Bright Cyan -> Systems Green)
+theme[download_start]="#88ccff"
+theme[download_mid]="#aaddff"
+theme[download_end]="#99cc66"
+
+# Upload graph colors (Periwinkle -> Lavender -> Bright Lavender)
+theme[upload_start]="#9999ff"
+theme[upload_mid]="#cc99cc"
+theme[upload_end]="#dfb3df"
+
+# Process box color gradient
+theme[process_start]="#ff9933"
+theme[process_mid]="#9999ff"
+theme[process_end]="#cc99cc"
+
+# Graph gradient colors (Deep Space -> LCARS spectrum)
+theme[gradient_color_0]="#06070a"
+theme[gradient_color_1]="#0c0e14"
+theme[gradient_color_2]="#332b40"
+theme[gradient_color_3]="#1a1d28"
+theme[gradient_color_4]="#9999ff"
+theme[gradient_color_5]="#88ccff"
+theme[gradient_color_6]="#ff9933"
+theme[gradient_color_7]="#ff9966"

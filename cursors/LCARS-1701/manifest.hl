@@ -1,0 +1,4 @@
+name = LCARS-1701
+description = ENTERPRISE: LCARS Edition — Deep Space geometric pointer & 8-frame rotating deflector ring cursor pack for Omarchy
+version = 1.0
+cursors_directory = hyprcursors

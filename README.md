@@ -218,6 +218,14 @@ cd omarchy-theme-enterprise
 omarchy-theme-set enterprise
 ```
 
+### Using Tern?
+
+This theme works automatically with **[Omarchy for Tern](https://github.com/acrogenesis/tern-omarchy)** by [@acrogenesis](https://github.com/acrogenesis). Install the plugin once inside Tern and it will sync your tabs, sidebar, cursor, selection, and all 16 ANSI colors live whenever you switch Omarchy themes:
+
+```bash
+tern plugin install github.com/acrogenesis/tern-omarchy
+```
+
 ---
 
 ## License & Original Artwork

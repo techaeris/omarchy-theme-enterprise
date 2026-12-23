@@ -1,0 +1,53 @@
+# ENTERPRISE: LCARS Edition — Mako Notification Theme
+# Surface (#0C0E14), Base (#06070A), Foreground (#D8DCE6),
+# Border (#1A1D28), Muted (#7A8296), Accent (#FF9933 / #FF9966)
+
+# Typography & Layout
+font=JetBrainsMono Nerd Font 10.5
+anchor=top-right
+layer=overlay
+width=360
+height=140
+margin=12
+padding=14,16
+max-visible=5
+sort=-time
+markup=1
+actions=1
+icons=1
+max-icon-size=40
+format=<b>%s</b>\n%b
+
+# Surface, Sharp Geometry & Primary Accent Border
+background-color=#0C0E14EE
+text-color=#D8DCE6
+border-size=1
+border-color=#FF9933
+border-radius=0
+progress-color=over #FF993344
+
+# Sensible Timeouts
+default-timeout=5000
+ignore-timeout=0
+
+[urgency=low]
+background-color=#0C0E14E6
+text-color=#7A8296
+border-color=#1A1D28
+border-size=1
+default-timeout=3500
+
+[urgency=normal]
+background-color=#0C0E14EE
+text-color=#D8DCE6
+border-color=#FF9933
+border-size=1
+default-timeout=5000
+
+[urgency=high]
+background-color=#06070AF5
+text-color=#D8DCE6
+border-color=#FF9966
+border-size=3
+default-timeout=0
+ignore-timeout=1
